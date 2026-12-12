@@ -91,7 +91,7 @@ them goes wrong, please tell us on the Discord:
 - No game file is distributed, except images made from the game's textures: the wall posters (the game's
   poster sheets with our own pictures pasted on them) and the item icons and
   floor maps of the PopTracker pack (attached to each release).
-- **AI**: AI is used for this project; it is vibe coding, but every piece of code is reviewed by a human to make sure everything is in order.
+- **AI**: this project is developed with AI assistance; I review and verify the code. See [AI_DISCLOSURE.md](AI_DISCLOSURE.md).
 - **Not affiliated with Archipelago**: this is an independent project. If you run into a problem, join the [Discord](https://discord.gg/yqKUMMkWhr) or open an [issue on GitHub](../../issues); please don't ask for help on the official Archipelago Discord.
 - Five Nights at Freddy's is a trademark of Scott Cawthon; Security Breach is developed by Steel Wool Studios.
   This fan project is not affiliated with them.
@@ -193,7 +193,7 @@ une vraie partie. Si l'un d'eux pose problème, dites-le sur le Discord :
 - Aucun fichier du jeu n'est distribué, sauf des images faites à partir des textures du jeu : les affiches
   murales (les planches d'affiches du jeu avec nos images collées dessus) et les
   icônes et plans d'étage du pack PopTracker (joint à chaque release).
-- **IA** : l'IA est utilisée pour ce projet ; c'est du vibe coding, mais chaque code est examiné par un humain pour vérifier que tout est en ordre.
+- **IA** : ce projet est développé avec l'aide d'une IA ; je relis et vérifie le code. Voir [AI_DISCLOSURE.md](AI_DISCLOSURE.md).
 - **Non affilié à Archipelago** : c'est un projet indépendant. En cas de problème, rejoins le [Discord](https://discord.gg/yqKUMMkWhr) ou ouvre un [rapport sur GitHub](../../issues) ; ne demande pas d'aide sur le Discord officiel d'Archipelago.
 - Five Nights at Freddy's est une marque de Scott Cawthon ; Security Breach est développé par Steel Wool
   Studios. Ce projet de fan n'est pas affilié à eux.
