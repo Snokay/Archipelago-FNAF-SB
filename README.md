@@ -1,4 +1,4 @@
-# Five Nights at Freddy's: Security Breach Archipelago — alpha 0.9.1.17
+# Five Nights at Freddy's: Security Breach Archipelago — beta 0.9.1.17
 
 ### 📖 [Setup guide / Guide d'installation](SETUP_GUIDE.md) · ⬇️ [Download / Télécharger](../../releases) · 💬 [Discord](https://discord.gg/yqKUMMkWhr)
 
@@ -8,7 +8,7 @@
 passes, Freddy's upgrades and more are shuffled with the other players of a multiworld. The mod runs on
 [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS) and comes with a launcher that installs everything.
 
-> **Alpha**: a full game was played from start to goal, but expect bugs. Please report them on the Discord.
+> **Beta**: a full game was played from start to goal, but expect bugs. Please report them on the Discord.
 
 ## Features
 
@@ -77,7 +77,7 @@ them goes wrong, please tell us on the Discord:
   logic: the Performance Disk can no longer end up behind the elevator it opens.
 - (0.9.1.17) the Faz Camera is taken away during the black screen of the Vanny kidnapping (end of the Loading Dock) and given back when you leave through the vent: a flash there skipped the cutscene and broke the save.
 
-## Known limitations (alpha)
+## Known limitations (beta)
 
 - If a scene gets stuck (an animatronic or a door that does not move), press **F10**.
 - Close the game before installing an update with the launcher.
@@ -104,7 +104,7 @@ Monde [Archipelago](https://archipelago.gg) pour **Five Nights at Freddy's: Secu
 badges, passes, améliorations de Freddy et plus sont mélangés avec les autres joueurs d'un multiworld. Le mod
 tourne sur [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS) et un launcher installe tout.
 
-> **Alpha** : une partie complète a été jouée jusqu'au goal, mais il reste des bugs. Signalez-les sur le Discord.
+> **Bêta** : une partie complète a été jouée jusqu'au goal, mais il reste des bugs. Signalez-les sur le Discord.
 
 ## Contenu
 
@@ -179,7 +179,7 @@ une vraie partie. Si l'un d'eux pose problème, dites-le sur le Discord :
   qu'il ouvre.
 - (0.9.1.17) la Faz Camera est retirée pendant l'écran noir de l'enlèvement par Vanny (fin du quai de chargement) et rendue à la sortie du conduit : un flash à ce moment sautait la cinématique et cassait la sauvegarde.
 
-## Limites connues (alpha)
+## Limites connues (bêta)
 
 - Si une scène reste coincée (un animatronique ou une porte qui ne bouge plus), appuie sur **F10**.
 - Ferme le jeu avant d'installer une mise à jour avec le launcher.
