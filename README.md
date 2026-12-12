@@ -1,4 +1,4 @@
-# Five Nights at Freddy's: Security Breach Archipelago — alpha 0.9.1.16
+# Five Nights at Freddy's: Security Breach Archipelago — alpha 0.9.1.17
 
 ### 📖 [Setup guide / Guide d'installation](SETUP_GUIDE.md) · ⬇️ [Download / Télécharger](../../releases) · 💬 [Discord](https://discord.gg/yqKUMMkWhr)
 
@@ -75,6 +75,7 @@ them goes wrong, please tell us on the Discord:
 - (0.9.1.14) retro CDs (they only appear at the end of the game) never holding an important item.
 - (0.9.1.16) the Parts and Service spots (Freddy upgrade messages, Glam Roxy Figure) coming after Showtime in the
   logic: the Performance Disk can no longer end up behind the elevator it opens.
+- (0.9.1.17) the Faz Camera is taken away during the black screen of the Vanny kidnapping (end of the Loading Dock) and given back when you leave through the vent: a flash there skipped the cutscene and broke the save.
 
 ## Known limitations (alpha)
 
@@ -176,6 +177,7 @@ une vraie partie. Si l'un d'eux pose problème, dites-le sur le Discord :
 - (0.9.1.16) les emplacements de Pièces et Entretien (messages des améliorations de Freddy, figurine de Roxy Glam)
   placés après Showtime dans la logique : le disque du spectacle ne peut plus se retrouver derrière l'ascenseur
   qu'il ouvre.
+- (0.9.1.17) la Faz Camera est retirée pendant l'écran noir de l'enlèvement par Vanny (fin du quai de chargement) et rendue à la sortie du conduit : un flash à ce moment sautait la cinématique et cassait la sauvegarde.
 
 ## Limites connues (alpha)
 
